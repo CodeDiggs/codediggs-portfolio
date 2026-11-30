@@ -82,6 +82,15 @@ const featuredProjects: FeaturedProject[] = [
     displayUrl: 'truthtableslab.com',
     technologies: ['AI-assisted research', 'Evidence tracking', 'Background workers', 'Private workspace'],
   },
+  {
+    name: 'International Job Board',
+    tagline: 'Where do you want to work?',
+    description:
+      'Browse job openings by country and region, visit the original job postings, and save a résumé to your applicant profile.',
+    url: 'https://ijoboard.com/',
+    displayUrl: 'ijoboard.com',
+    technologies: ['React', 'TypeScript', 'Flask'],
+  },
 ]
 
 const publications: Publication[] = [
@@ -157,13 +166,6 @@ const selectedProjects: GitHubProject[] = [
       'Python research prototype for storing and prioritizing persistent context in a hierarchical neural-network layer, with CLI tools and tests.',
     html_url: `${githubProfile}/context-tree-nn-layer`,
     technologies: ['Python', 'Neural networks'],
-  },
-  {
-    name: 'jobboard',
-    description:
-      'A job-board application with separate frontend and backend code, exploring a full-stack approach to job discovery.',
-    html_url: `${githubProfile}/jobboard`,
-    technologies: ['React', 'TypeScript', 'Flask'],
   },
   {
     name: 'Food-API-Website',

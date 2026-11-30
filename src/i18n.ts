@@ -39,11 +39,12 @@ const vietnamese: Record<string, string> = {
   'A living character sheet for your real life': 'Bảng nhân vật sống cho cuộc sống thực của bạn',
   'A real-life RPG personal-development app that turns lived experience into a persistent character sheet, tracking skills, attributes, talents, goals, activities, evidence, and deterministic XP rather than relying on streaks.':
     'Ứng dụng phát triển bản thân theo phong cách RPG ngoài đời thực, biến trải nghiệm sống thành một bảng nhân vật lâu dài, theo dõi kỹ năng, thuộc tính, tài năng, mục tiêu, hoạt động, bằng chứng và XP xác định thay vì dựa vào chuỗi ngày liên tiếp.',
-  'Visit sagestatus.com': 'Truy cập sagestatus.com',
+  Visit: 'Truy cập',
+  'Where do you want to work?': 'Bạn muốn làm việc ở đâu?',
+  'Browse job openings by country and region, visit the original job postings, and save a résumé to your applicant profile.':
+    'Xem việc làm theo quốc gia và khu vực, mở tin tuyển dụng gốc và lưu CV vào hồ sơ ứng viên của bạn.',
   'Python research prototype for storing and prioritizing persistent context in a hierarchical neural-network layer, with CLI tools and tests.':
     'Nguyên mẫu nghiên cứu Python để lưu trữ và ưu tiên ngữ cảnh dài hạn trong một lớp mạng nơ-ron phân cấp, kèm công cụ CLI và kiểm thử.',
-  'A job-board application with separate frontend and backend code, exploring a full-stack approach to job discovery.':
-    'Ứng dụng bảng việc làm với frontend và backend tách riêng, thử nghiệm cách tiếp cận full-stack cho việc tìm kiếm cơ hội nghề nghiệp.',
   'A Django web application integrating multiple food-related APIs.':
     'Ứng dụng web Django tích hợp nhiều API liên quan đến thực phẩm.',
   'A Flask web application with articles, user profiles, dashboards, and Flask-SQLAlchemy-backed features.':
