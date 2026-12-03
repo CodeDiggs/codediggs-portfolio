@@ -29,13 +29,6 @@ type CredentialDocument = {
   downloadLabel?: string
 }
 
-type GitHubProject = {
-  name: string
-  description: string
-  html_url: string
-  technologies: string[]
-}
-
 type FeaturedProject = {
   name: string
   tagline: string
@@ -60,8 +53,7 @@ type Publication = {
   tags: string[]
 }
 
-const githubProfile = 'https://github.com/CodeDiggs'
-const repositoriesUrl = `${githubProfile}?tab=repositories`
+const repositoriesUrl = 'https://github.com/CodeDiggs?tab=repositories'
 
 const featuredProjects: FeaturedProject[] = [
   {
@@ -157,53 +149,13 @@ const publications: Publication[] = [
   },
 ]
 
-// Editorial selection, not an automatic dump of the public GitHub account.
-// Each linked repository is public; the complete archive is linked below the gallery.
-const selectedProjects: GitHubProject[] = [
-  {
-    name: 'context-tree-nn-layer',
-    description:
-      'Python research prototype for storing and prioritizing persistent context in a hierarchical neural-network layer, with CLI tools and tests.',
-    html_url: `${githubProfile}/context-tree-nn-layer`,
-    technologies: ['Python', 'Neural networks'],
-  },
-  {
-    name: 'Food-API-Website',
-    description:
-      'A Django web application integrating multiple food-related APIs.',
-    html_url: `${githubProfile}/Food-API-Website`,
-    technologies: ['Django', 'API integrations'],
-  },
-  {
-    name: 'GetMowed2',
-    description:
-      'A Flask web application with articles, user profiles, dashboards, and Flask-SQLAlchemy-backed features.',
-    html_url: `${githubProfile}/GetMowed2`,
-    technologies: ['Flask', 'Flask-SQLAlchemy'],
-  },
-  {
-    name: 'AiPersonalityGenerator',
-    description:
-      'An exploratory C++ project examining personality layers and behavior models for AI characters.',
-    html_url: `${githubProfile}/AiPersonalityGenerator`,
-    technologies: ['C++', 'Experimental AI'],
-  },
-]
-
 // Keep the hamburger structure in sync with the headings rendered from résumé data.
 const toAnchorId = (value: string) =>
   value.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 const navItems: NavItem[] = [
   { label: 'About', href: '#about' },
-  {
-    label: 'Projects',
-    href: '#projects',
-    children: [
-      { label: 'Featured Projects', href: '#featured-projects' },
-      { label: 'Selected Repositories', href: '#github-repositories' },
-    ],
-  },
+  { label: 'Projects', href: '#projects' },
   { label: 'Publications', href: '#publications' },
   {
     label: 'Experience',
@@ -254,11 +206,6 @@ const navItems: NavItem[] = [
   },
   { label: 'Contact', href: '#contact' },
 ]
-
-const displayName = (name: string) =>
-  name
-    .replace(/[-_]+/g, ' ')
-    .replace(/\b\w/g, (letter) => letter.toUpperCase())
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -439,16 +386,11 @@ export default function App() {
           </p>
         </section>
 
-        <section id="projects" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-20">
-          <h2 className="mb-4 text-center text-3xl font-semibold text-cyan-400">
-            Projects
+        <section id="projects" aria-labelledby="featured-projects" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-20">
+          <h2 id="featured-projects" className="mb-8 scroll-mt-24 text-center text-3xl font-semibold text-cyan-400">
+            Live Projects
           </h2>
-          <p className="mx-auto mb-10 max-w-2xl text-center text-slate-400">
-            Featured live work and a selection of software projects and experiments.
-          </p>
-
-          <h3 id="featured-projects" className="mb-5 scroll-mt-24 text-xl font-semibold text-slate-200">Featured Projects</h3>
-          <div className="mb-10 space-y-6">
+          <div className="space-y-6">
             {featuredProjects.map((project) => (
               <a
                 key={project.url}
@@ -487,68 +429,15 @@ export default function App() {
             ))}
           </div>
 
-          <h3 id="github-repositories" className="mb-5 scroll-mt-24 text-xl font-semibold text-slate-200">Selected Repositories</h3>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {selectedProjects.map((project) => (
-              <a
-                key={project.html_url}
-                href={project.html_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex min-h-52 flex-col rounded-xl border border-slate-800 bg-slate-900 p-6 transition hover:-translate-y-1 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-950/40 focus:outline-none focus:ring-2 focus:ring-cyan-400"
-              >
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="text-xl font-medium text-cyan-300 group-hover:text-cyan-200">
-                    {displayName(project.name)}
-                  </h3>
-                  <span aria-hidden="true" className="text-slate-500 transition group-hover:text-cyan-400">
-                    ↗
-                  </span>
-                </div>
-                <p className="mt-3 flex-1 leading-relaxed text-slate-400">
-                  {project.description}
-                </p>
-                <div className="mt-5 flex flex-wrap gap-2 text-xs">
-                  {project.technologies.map((technology) => (
-                    <span
-                      key={technology}
-                      className="rounded-full bg-slate-800 px-3 py-1 text-slate-300"
-                    >
-                      {technology}
-                    </span>
-                  ))}
-                </div>
-              </a>
-            ))}
-          </div>
-          <div className="mt-10 rounded-xl border border-slate-800 bg-slate-950/60 p-6">
-            <h4 className="text-lg font-semibold text-cyan-300">Earlier Software Projects</h4>
-            <p className="mt-2 text-sm text-slate-400">
-              Historical work documented in an earlier résumé; these are not presented as current live deployments.
-            </p>
-            <div className="mt-5 space-y-4 text-slate-300">
-              <div>
-                <p className="font-semibold text-slate-200">Get Mowed / Gitermowed.com — December 2020</p>
-                <p className="mt-1 leading-relaxed text-slate-400">
-                  Designed and developed a Flask web application using Flask-SQLAlchemy and SQLite.
-                </p>
-              </div>
-              <div className="border-t border-slate-800 pt-4">
-                <p className="font-semibold text-slate-200">Task List — September 2020</p>
-                <p className="mt-1 leading-relaxed text-slate-400">
-                  Built a simple Flask and Python CRUD application, previously hosted on Heroku.
-                </p>
-              </div>
-            </div>
-          </div>
           <div className="mt-10 text-center">
             <a
+              id="github-repositories"
               href={repositoriesUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-cyan-400 px-5 py-3 font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950 focus:outline-none focus:ring-2 focus:ring-cyan-400"
+              className="inline-block scroll-mt-24 rounded-lg border border-cyan-400 px-5 py-3 font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950 focus:outline-none focus:ring-2 focus:ring-cyan-400"
             >
-              Browse all public GitHub repositories <span aria-hidden="true">↗</span>
+              View my GitHub repositories
             </a>
           </div>
         </section>

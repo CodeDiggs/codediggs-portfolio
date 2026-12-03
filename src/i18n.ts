@@ -11,8 +11,7 @@ const vietnamese: Record<string, string> = {
   'Close menu': 'Đóng menu',
   About: 'Giới thiệu',
   Projects: 'Dự án',
-  'Featured Project': 'Dự án nổi bật',
-  'Selected Repositories': 'Kho mã được chọn',
+  'Live Projects': 'Các dự án đang hoạt động',
   Publications: 'Ấn phẩm',
   Experience: 'Kinh nghiệm',
   'Professional Experience': 'Kinh nghiệm chuyên môn',
@@ -33,8 +32,6 @@ const vietnamese: Record<string, string> = {
     'Tôi là một chuyên gia công nghệ đa lĩnh vực, nhà giáo dục và doanh nhân với kinh nghiệm về kỹ thuật phần mềm, chẩn đoán ô tô, hỗ trợ CNTT và mạng, hệ thống điện hạ thế và thiết kế kỹ thuật. Nền tảng của tôi kết hợp sửa chữa thực tế và xử lý sự cố hệ thống với phát triển phần mềm, tự động hóa, vận hành doanh nghiệp và giảng dạy trong lớp học/phòng thực hành.',
   'I approach problems by understanding how the pieces interact, identifying root causes, and turning complex ideas into practical, maintainable solutions. That same curiosity informs my independent research and work with emerging AI technologies, connecting mechanical, electrical, and digital disciplines rather than treating them as separate fields.':
     'Tôi giải quyết vấn đề bằng cách hiểu cách các thành phần tương tác, xác định nguyên nhân gốc và biến những ý tưởng phức tạp thành giải pháp thực tế, dễ bảo trì. Sự tò mò đó cũng định hướng nghiên cứu độc lập và công việc của tôi với các công nghệ AI mới, kết nối cơ khí, điện và kỹ thuật số thay vì xem chúng là những lĩnh vực tách biệt.',
-  'Featured live work and a selection of software projects and experiments.':
-    'Các dự án đang hoạt động cùng một số dự án phần mềm và thử nghiệm tiêu biểu.',
   'Featured Live Project': 'Dự án đang hoạt động nổi bật',
   'A living character sheet for your real life': 'Bảng nhân vật sống cho cuộc sống thực của bạn',
   'A real-life RPG personal-development app that turns lived experience into a persistent character sheet, tracking skills, attributes, talents, goals, activities, evidence, and deterministic XP rather than relying on streaks.':
@@ -43,22 +40,7 @@ const vietnamese: Record<string, string> = {
   'Where do you want to work?': 'Bạn muốn làm việc ở đâu?',
   'Browse job openings by country and region, visit the original job postings, and save a résumé to your applicant profile.':
     'Xem việc làm theo quốc gia và khu vực, mở tin tuyển dụng gốc và lưu CV vào hồ sơ ứng viên của bạn.',
-  'Python research prototype for storing and prioritizing persistent context in a hierarchical neural-network layer, with CLI tools and tests.':
-    'Nguyên mẫu nghiên cứu Python để lưu trữ và ưu tiên ngữ cảnh dài hạn trong một lớp mạng nơ-ron phân cấp, kèm công cụ CLI và kiểm thử.',
-  'A Django web application integrating multiple food-related APIs.':
-    'Ứng dụng web Django tích hợp nhiều API liên quan đến thực phẩm.',
-  'A Flask web application with articles, user profiles, dashboards, and Flask-SQLAlchemy-backed features.':
-    'Ứng dụng web Flask với bài viết, hồ sơ người dùng, bảng điều khiển và các tính năng dùng Flask-SQLAlchemy.',
-  'An exploratory C++ project examining personality layers and behavior models for AI characters.':
-    'Dự án thử nghiệm C++ nghiên cứu các lớp tính cách và mô hình hành vi cho nhân vật AI.',
-  'Earlier Software Projects': 'Các dự án phần mềm trước đây',
-  'Historical work documented in an earlier résumé; these are not presented as current live deployments.':
-    'Các dự án cũ được ghi nhận trong hồ sơ trước đây; chúng không được trình bày như các hệ thống hiện đang hoạt động.',
-  'Designed and developed a Flask web application using Flask-SQLAlchemy and SQLite.':
-    'Thiết kế và phát triển ứng dụng web Flask sử dụng Flask-SQLAlchemy và SQLite.',
-  'Built a simple Flask and Python CRUD application, previously hosted on Heroku.':
-    'Xây dựng ứng dụng CRUD đơn giản bằng Flask và Python, trước đây được triển khai trên Heroku.',
-  'Browse all public GitHub repositories': 'Xem tất cả kho mã GitHub công khai',
+  'View my GitHub repositories': 'Xem các kho mã của tôi trên GitHub',
   'Independent research and formal technical writing published with permanent citations.':
     'Nghiên cứu độc lập và các bài viết kỹ thuật chính thức được xuất bản với trích dẫn vĩnh viễn.',
   Publication: 'Ấn phẩm',
